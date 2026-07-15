@@ -1,0 +1,47 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <title>Smartwatch Comparison</title>
+</head>
+<body>
+
+    <table border="1">
+        <caption>Comparing Three Popular Smartwatches</caption>
+        <tr>
+            <th>Model Name</th>
+            <th>Price</th>
+            <th>Battery Life</th>
+            <th colspan="2">Special Features</th>
+        </tr>
+        <tr>
+            <td>Apex Fit</td>
+            <td>$199</td>
+            <td>5 Days</td>
+            <td>GPS Tracking</td>
+            <td>Heart Monitor</td>
+        </tr>
+        <tr>
+            <td>Chronos Lite</td>
+            <td>$249</td>
+            <td>2 Days</td>
+            <td>Cellular Data</td>
+            <td>Heart Monitor</td>
+        </tr>
+        <tr>
+            <td>Zenith Track</td>
+            <td>$149</td>
+            <td>14 Days</td>
+            <td>GPS Tracking</td>
+            <td>Sleep Tracker</td>
+        </tr>
+    </table>
+
+    <h3>Three Conclusions From the Table</h3>
+    <ul>
+        <li>**Cheapest model**: The Zenith Track costs the least amount of money.</li>
+        <li>**Best battery**: The cheapest watch also has the longest battery life.</li>
+        <li>**Common feature**: Two out of the three smartwatches include a heart monitor.</li>
+    </ul>
+
+</body>
+</html>
